@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combined Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2 class="logo">MyPortfolio</h2>
+    <ul>
+      <li><a href="#" data-section="home">Home</a></li>
+      <li><a href="#" data-section="todo">To-Do App</a></li>
+      <li><a href="#" data-section="products">Products</a></li>
+    </ul>
+  </nav>
+  <!-- Portfolio Home -->
+  <section id="home" class="active">
+    <header class="hero">
+      <h1>Hello, I'm <span>Sanjana Sinha</span></h1>
+      <p>Aspiring Web Developer 🚀</p>
+    </header>
+    <h2>About Me</h2>
+    <p>I’m passionate about building interactive, user-friendly websites with HTML, CSS, and JavaScript.</p>
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card"><h3>📝 To-Do App</h3><p>A note-taking app with localStorage.</p></div>
+      <div class="project-card"><h3>🛍️ Product Page</h3><p>Filter and sort products dynamically.</p></div>
+    </div>
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required><br><br>
+      <input type="email" placeholder="Your Email" required><br><br>
+      <textarea placeholder="Your Message" required></textarea><br><br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  <!-- To-Do App -->
+  <section id="todo">
+    <div class="app">
+      <h2>📝 To-Do & Notes</h2>
+      <form id="new-item-form">
+        <input id="title" type="text" placeholder="Add a task..." required>
+        <button type="submit">Add</button>
+      </form>
+      <ul id="list"></ul>
+    </div>
+  </section>
+  <!-- Products -->
+  <section id="products">
+    <h2>🛍️ Products</h2>
+    <div class="controls">
+      <label>Category:</label>
+      <select id="category">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+        <option value="books">Books</option>
+      </select>
+      <label>Sort by:</label>
+      <select id="sort">
+        <option value="default">Default</option>
+        <option value="price-asc">Price Low→High</option>
+        <option value="price-desc">Price High→Low</option>
+        <option value="rating-desc">Rating High→Low</option>
+      </select>
+    </div>
+    <div id="product-list" class="products"></div>
+  </section>
+  <footer><p>© 2025 Combined Project | Built with ❤️ HTML, CSS & JS</p></footer>
+  <script src="script.js">
+  </script>
+</body>
+</html>
